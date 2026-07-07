@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AYDIN GİYİM MAĞAZA</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#000;
+color:#FFD700;
+overflow-x:hidden;
+}
+
+header{
+background:#111;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:3px solid gold;
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+animation:parla 2s infinite;
+}
+
+nav a{
+color:gold;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+transition:.4s;
+}
+
+nav a:hover{
+color:white;
+}
+
+@keyframes parla{
+0%{text-shadow:0 0 5px gold;}
+50%{text-shadow:0 0 25px gold;}
+100%{text-shadow:0 0 5px gold;}
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+animation:yukari 2s infinite;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+button{
+padding:15px 35px;
+background:gold;
+color:black;
+border:none;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+border-radius:30px;
+transition:.4s;
+}
+
+button:hover{
+background:white;
+transform:scale(1.1);
+}
+
+@keyframes yukari{
+0%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+100%{transform:translateY(0);}
+}
+
+.baslik{
+text-align:center;
+font-size:40px;
+margin:50px 0;
+}
+
+.urunler{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:20px;
+}
+
+.kart{
+width:300px;
+background:#111;
+border:2px solid gold;
+border-radius:15px;
+overflow:hidden;
+transition:.5s;
+}
+
+.kart:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px gold;
+}
+
+.kart img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.kart h2{
+padding:15px;
+}
+
+.kart p{
+padding:0 15px 15px;
+}
+
+footer{
+margin-top:60px;
+padding:30px;
+text-align:center;
+border-top:2px solid gold;
+background:#111;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">AYDIN GİYİM MAĞAZA</div>
+
+<nav>
+<a href="#">Anasayfa</a>
+<a href="#">Kadın</a>
+<a href="#">Erkek</a>
+<a href="#">Çocuk</a>
+<a href="https://www.instagram.com/direct/t/114249969969327">İletişim</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>AYDIN GİYİM </h1>
+
+<p>Kaliteli • Şık • Uygun Fiyatlı Alışveriş</p>
+<a href="https://www.instagram.com/aydin_giyim_viransehir/"
+<button </button></button><h1 style="background-color: black; color: #FFD700; a{
+    color: rgb(228, 253, 0);
+    text-decoration: none;
+}">ALIŞVERİŞE BAŞLA </button> </h1>
+</a>
+</div>
+
+</section>
+
+<h1 class="baslik">KATEGORİLER</h1>
+
+<div class="urunler">
+
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80">
+<h2>👗 Kadın Giyim</h2>
+<p>En yeni sezon ürünleri.</p>
+</div>
+
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80">
+<h2>👔 Erkek Giyim</h2>
+<p>Modern ve şık kombinler.</p>
+</div>
+
+<div class="kart">
+<img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800&q=80">
+<h2>🧒 Çocuk Giyim</h2>
+<p>Rahat ve kaliteli çocuk ürünleri.</p>
+</div>
+
+</div>
+
+<footer>
+
+<h2>AYDIN GİYİM MAĞAZA</h2>
+
+<p>🖤 Şıklığın Yeni Adresi 💛</p>
+
+<p>Kaliteli Ürün • Güvenli Alışveriş • Uygun Fiyat</p>
+
+<p>© 2026 AYDIN GİYİM MAĞAZA</p>
+
+</footer>
+
+</body>
+</html>
